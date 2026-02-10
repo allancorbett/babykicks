@@ -6,9 +6,41 @@
   <meta name="theme-color" content="#b35a7a">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="Free, private baby kick tracker. Count and log your baby's kicks with no sign-up, no ads, and no data collection. All data stays on your device.">
+  <meta name="keywords" content="baby kick tracker, baby kick counter, fetal movement tracker, pregnancy tracker, kick count, free, private, no ads, no tracking">
+  <link rel="canonical" href="https://babykicks.vercel.app/">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://babykicks.vercel.app/">
+  <meta property="og:title" content="Baby Kick Tracker — Free &amp; Private">
+  <meta property="og:description" content="Count and log your baby's kicks with no sign-up, no ads, and no data collection. Works offline. All data stays on your device.">
+  <meta property="og:image" content="https://babykicks.vercel.app/icon-512.png">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Baby Kick Tracker — Free &amp; Private">
+  <meta name="twitter:description" content="Count and log your baby's kicks with no sign-up, no ads, and no data collection. All data stays on your device.">
+  <meta name="twitter:image" content="https://babykicks.vercel.app/icon-512.png">
   <link rel="manifest" href="/manifest.json">
   <link rel="apple-touch-icon" href="/icon-192.png">
-  <title>Baby Kick Tracker</title>
+  <title>Baby Kick Tracker — Free &amp; Private, No Data Collection</title>
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Baby Kick Tracker",
+    "url": "https://babykicks.vercel.app/",
+    "description": "Free, private baby kick tracker. Count and log your baby's kicks with no sign-up, no ads, and no data collection. All data stays on your device.",
+    "applicationCategory": "HealthApplication",
+    "operatingSystem": "Any",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "featureList": "Kick counting, Daily statistics, Kick pattern chart, CSV export/import, Offline support, No account required, No data collection"
+  }
+  </script>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; touch-action: manipulation; }
 
@@ -263,8 +295,36 @@
       padding: 20px 0;
     }
 
+    .trust-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin: 24px 0 8px;
+      max-width: 500px;
+      width: 100%;
+    }
+
+    .trust-badge {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: #fff;
+      border: 1px solid #e8ddd8;
+      border-radius: 10px;
+      padding: 8px 14px;
+      font-size: 0.78rem;
+      color: #5a4a4a;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+
+    .trust-badge .badge-icon {
+      font-size: 1rem;
+      line-height: 1;
+    }
+
     footer {
-      margin-top: 24px;
+      margin-top: 12px;
       padding: 16px;
       text-align: center;
       font-size: 0.75rem;
@@ -322,10 +382,19 @@
   <div class="section-title">Kick Log</div>
   <div class="log-container" id="log"></div>
 
+  <div class="trust-badges">
+    <div class="trust-badge"><span class="badge-icon">&#x1f512;</span> 100% Private</div>
+    <div class="trust-badge"><span class="badge-icon">&#x1f4b0;</span> Free Forever</div>
+    <div class="trust-badge"><span class="badge-icon">&#x1f6ab;</span> No Ads</div>
+    <div class="trust-badge"><span class="badge-icon">&#x1f4f4;</span> Works Offline</div>
+    <div class="trust-badge"><span class="badge-icon">&#x1f4bb;</span> Open Source</div>
+    <div class="trust-badge"><span class="badge-icon">&#x26d4;</span> No Sign-Up</div>
+  </div>
+
   <footer>
-    No data leaves your device. All kicks are stored locally in your browser.
-    No analytics, no cookies, no tracking.
-    <br><a href="https://github.com/allancorbett/babykicks">View on GitHub</a>
+    Your data never leaves your device. All kicks are stored locally in your browser.
+    No accounts, no analytics, no cookies, no tracking. Completely free and open source.
+    <br><a href="https://github.com/allancorbett/babykicks">View source on GitHub</a>
   </footer>
 
   <script>
